@@ -109,6 +109,7 @@ Suppliers, specifications, procurement, and open hardware for defense applicatio
 - [OpenPilot](https://github.com/commaai/openpilot) — Open-source driver assistance system. Not defense-specific, but foundational for understanding autonomous vehicle stacks.
 - [ArduPilot](https://ardupilot.org) — Open-source autopilot for drones and unmanned vehicles. Widely used in research, hobbyist, and some military-adjacent contexts.
 - [PX4 Autopilot](https://px4.io) — Professional open-source drone autopilot. Used in commercial, research, and civil defense UAV applications.
+- [MurmurLRS](https://github.com/PotatoSpudowski/MurmurLRS) — Encrypted ExpressLRS fork adding Ascon-128 packet encryption and keyed frequency hopping for RC links.
 - [GNU Radio](https://www.gnuradio.org) — Open-source toolkit for software-defined radio (SDR). Foundational for understanding signals intelligence and electronic warfare concepts.
 - [OpenMHA — Hearing Aid Research](https://github.com/HoerTech-gGmbH/openMHA) — Open-source hearing protection and communication DSP — one example of defense-adjacent open hardware research.
 
